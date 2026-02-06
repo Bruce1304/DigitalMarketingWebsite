@@ -1,0 +1,371 @@
+:root {
+  --primary: #ffb703;
+  --bg: #ffffff;
+  --text: #222;
+  --card: #f5f5f5;
+}
+
+/* Dark mode */
+body.dark {
+  --bg: #0b0b0b;
+  --text: #eee;
+  --card: #1a1a1a;
+}
+
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  padding-top: 80px;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* ================= NAVBAR ================= */
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.9);
+  padding: 18px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+
+nav h2 {
+  color: var(--primary);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.toggle {
+  cursor: pointer;
+  color: #fff;
+  font-size: 14px;
+}
+
+/* ================= HERO ================= */
+
+header {
+  min-height: 70vh;
+  background: radial-gradient(circle at top right, #222, #000);
+  color: #fff;
+  padding: 120px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+header h1 {
+  font-size: 56px;
+  max-width: 700px;
+}
+
+header h1 span {
+  color: var(--primary);
+}
+
+header p {
+  max-width: 600px;
+  margin-top: 20px;
+  color: #ccc;
+}
+
+/* ================= BUTTON ================= */
+
+.btn {
+  margin-top: 35px;
+  padding: 15px 38px;
+  background: var(--primary);
+  color: #000;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(255,183,3,0.3);
+}
+
+/* ================= SECTIONS ================= */
+
+section {
+  padding: 90px 10%;
+}
+
+h2 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.section-desc {
+  margin-bottom: 50px;
+  color: #777;
+}
+
+/* ================= GRIDS ================= */
+
+.services,
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: var(--card);
+  padding: 35px;
+  border-radius: 22px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+}
+
+.stat h3 {
+  font-size: 40px;
+  color: var(--primary);
+}
+
+/* ================= ABOUT ================= */
+
+.about {
+  background: #111;
+  color: #fff;
+  border-radius: 40px;
+  padding: 50px;
+}
+
+/* ================= CONTACT ================= */
+
+#contact {
+  margin-top: 60px;
+}
+
+.contact {
+  background: var(--card);
+  border-radius: 40px;
+  padding: 50px;
+  min-height: 300px;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+  background: #000;
+  color: #888;
+  text-align: center;
+  padding: 25px;
+  margin-top: 80px;
+}
+
+/* ================= ADMIN TABLE ================= */
+
+table {
+  width: 100%;
+  background: var(--card);
+  border-radius: 12px;
+  border-collapse: collapse;
+  margin-top: 30px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 14px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background: #000;
+  color: #fff;
+}
+
+tr:hover {
+  background: rgba(0,0,0,0.05);
+}
+
+/* ================= IMPORTANT FIX ================= */
+/* Reveal animation DISABLED (React safe) */
+
+.reveal {
+  opacity: 1;
+  transform: none;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 36px;
+  }
+
+  nav {
+    padding: 15px 6%;
+  }
+
+  section {
+    padding: 70px 6%;
+  }
+}
+
+
+/* ================= ADMIN AUTH PAGES ================= */
+
+/* Admin login page wrapper */
+.admin-login-page {
+  min-height: calc(100vh - 80px); /* navbar height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+}
+
+/* Admin login card */
+.admin-login-card {
+  background: var(--card);
+  width: 100%;
+  max-width: 420px;
+  padding: 45px 40px;
+  border-radius: 22px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+/* Title */
+.admin-login-card h2 {
+  margin-bottom: 30px;
+  font-size: 30px;
+  color: var(--text);
+}
+
+/* Inputs */
+.admin-login-card input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  background: transparent;
+  color: var(--text);
+}
+
+/* Dark mode input fix */
+body.dark .admin-login-card input {
+  border: 1px solid #333;
+}
+
+/* Button */
+.admin-login-card button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 50px;
+  background: var(--primary);
+  color: #000;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.admin-login-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(255,183,3,0.35);
+}
+
+/* ================= ADMIN DASHBOARD ================= */
+
+.admin-dashboard {
+  padding: 60px 10%;
+}
+
+/* Dashboard heading */
+.admin-dashboard h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+/* Dashboard stat */
+.admin-dashboard p {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+/* Fix table overflow on small screens */
+.admin-dashboard table {
+  overflow-x: auto;
+}
+
+/* ================= REMOVE CONTACT STYLE FROM ADMIN ================= */
+
+.admin-login-page section,
+.admin-dashboard section {
+  padding: 0;
+  background: none;
+}
+
+/* ================= RESPONSIVE ADMIN ================= */
+
+@media (max-width: 768px) {
+  .admin-login-card {
+    padding: 35px 25px;
+  }
+
+  .admin-dashboard {
+    padding: 40px 6%;
+  }
+}
+
+
+/* Contact textarea styling */
+.admin-login-card textarea {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  background: transparent;
+  color: var(--text);
+  resize: none;
+}
+
+body.dark .admin-login-card textarea {
+  border: 1px solid #333;
+}
