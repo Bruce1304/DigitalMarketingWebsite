@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/DigitalMarketingWebsite/static/css/main.bd19eac7.css",
+    "main.js": "/DigitalMarketingWebsite/static/js/main.491be105.js",
+    "index.html": "/DigitalMarketingWebsite/index.html",
+    "main.bd19eac7.css.map": "/DigitalMarketingWebsite/static/css/main.bd19eac7.css.map",
+    "main.491be105.js.map": "/DigitalMarketingWebsite/static/js/main.491be105.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bd19eac7.css",
+    "static/js/main.491be105.js"
+  ]
+}
